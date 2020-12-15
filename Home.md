@@ -1,6 +1,8 @@
 Welcome to the Library-Service-System wiki!
 
-分支命名尽量使用'工作内容-你的名字'的形式
+### 分支命名规范
+
+分支命名尽量使用`工作内容-你的名字`的形式
 
 ### Commit信息规范
 
